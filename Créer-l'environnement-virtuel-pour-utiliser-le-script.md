@@ -1,5 +1,3 @@
-# Créer l'environnement virtuel pour utiliser le script
-
 Votre environnement virtuel doit fonctionner avec python3. 
 
 ## Linux
